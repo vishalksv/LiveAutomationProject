@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-25T11:09:29 IST" name="Default suite" finished-at="2025-11-25T11:09:33 IST" duration-ms="4648">
+    <groups>
+    </groups>
+    <test started-at="2025-11-25T11:09:29 IST" name="Default test" finished-at="2025-11-25T11:09:33 IST" duration-ms="4648">
+      <class name="com.tutorialninja.register.TC_RF_001">
+        <test-method signature="verifyRegisteringWithmandatoryFields()[pri:0, instance:com.tutorialninja.register.TC_RF_001@4d154ccd]" started-at="2025-11-25T11:09:29 IST" name="verifyRegisteringWithmandatoryFields" finished-at="2025-11-25T11:09:33 IST" duration-ms="4600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringWithmandatoryFields -->
+      </class> <!-- com.tutorialninja.register.TC_RF_001 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
